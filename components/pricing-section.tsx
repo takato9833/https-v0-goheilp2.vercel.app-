@@ -39,7 +39,7 @@ export function PricingSection() {
               className="w-full text-lg sm:text-xl md:text-2xl py-7 sm:py-8 bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg hover:shadow-xl transition-all"
               asChild
             >
-              <a href="tel:08041442009">
+              <a href="tel:08053366944">
                 <Phone className="mr-2 sm:mr-3 h-6 w-6 sm:h-7 sm:w-7" />
                 今すぐ電話する
               </a>

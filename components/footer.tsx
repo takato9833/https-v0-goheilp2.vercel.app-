@@ -24,7 +24,7 @@ export function Footer() {
                 <Phone className="h-4 w-4 mt-1 shrink-0" />
                 <div>
                   <p className="font-semibold">TEL</p>
-                  <p className="opacity-90">08041442009</p>
+                  <p className="opacity-90">080-5336-6944</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">

@@ -39,7 +39,7 @@ export async function submitToGoogleSheets(formData: {
     console.error("Error submitting to Google Sheets:", error)
     return {
       success: false,
-      message: "送信に失敗しました。お手数ですがお電話（080-4144-2009）でお問い合わせください。",
+      message: "送信に失敗しました。お手数ですがお電話（080-5336-6944）でお問い合わせください。",
     }
   }
 }

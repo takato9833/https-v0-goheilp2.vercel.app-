@@ -111,7 +111,7 @@ export function HeroSection({ prefecture }: { prefecture?: string }) {
               className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-6 sm:py-6 border-2 border-accent hover:bg-accent/10 shadow-lg hover:shadow-xl transition-all bg-transparent"
               asChild
             >
-              <a href="tel:08041442009">
+              <a href="tel:08053366944">
                 <Phone className="mr-2 h-5 w-5" />
                 電話で問い合わせる
               </a>

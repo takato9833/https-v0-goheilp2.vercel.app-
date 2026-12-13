@@ -31,7 +31,7 @@ export function FooterCta() {
               className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary text-base px-8 py-6 shadow-lg"
               asChild
             >
-              <a href="tel:08041442009">
+              <a href="tel:08053366944">
                 <Phone className="mr-2 h-5 w-5" />
                 電話で問い合わせ
               </a>

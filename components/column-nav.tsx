@@ -30,7 +30,7 @@ export function ColumnNav() {
 
         <div className="flex items-center gap-2">
           <Button size="sm" variant="outline" className="hidden sm:inline-flex" asChild>
-            <a href="tel:08041442009">
+            <a href="tel:08053366944">
               <Phone className="mr-1.5 h-4 w-4" />
               電話相談
             </a>

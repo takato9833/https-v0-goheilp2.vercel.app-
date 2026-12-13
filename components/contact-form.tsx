@@ -88,7 +88,7 @@ export function ContactForm() {
               className="text-base md:text-lg px-8 py-6 border-2 shadow-lg hover:shadow-xl transition-all bg-transparent"
               asChild
             >
-              <a href="tel:08041442009">
+              <a href="tel:08053366944">
                 <Phone className="mr-2 h-5 w-5" />
                 電話で問い合わせ
               </a>
@@ -109,8 +109,8 @@ export function ContactForm() {
                 </div>
                 <div>
                   <p className="font-semibold mb-1">お電話でのお問い合わせ</p>
-                  <a href="tel:08041442009" className="text-lg text-accent hover:underline">
-                    080-4144-2009
+                  <a href="tel:08053366944" className="text-lg text-accent hover:underline">
+                    080-5336-6944
                   </a>
                   <p className="text-sm text-muted-foreground mt-1">受付時間：9:00～20:00（年中無休）</p>
                 </div>
