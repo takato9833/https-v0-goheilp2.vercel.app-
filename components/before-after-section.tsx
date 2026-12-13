@@ -129,7 +129,7 @@ function CaseCard({ caseData }: { caseData: (typeof cases)[0] }) {
             className="w-full text-xs sm:text-sm py-4 sm:py-5 border-2 bg-transparent"
             asChild
           >
-            <a href="tel:08041442009">
+            <a href="tel:08053366944">
               <Phone className="mr-1 h-4 w-4" />
               <span>電話で問い合わせ</span>
             </a>
